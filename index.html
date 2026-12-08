@@ -170,7 +170,7 @@ const ch=$('#ch'),lg=(h,c='')=>{const d=document.createElement('div');d.classNam
 lg('<b>대상유저</b>를 병먹금 대상으로 지정했다고 가정합니다.','del');
 const W=['안녕하세요?','@everyone','바보','멍청이','ㅋㅋㅋㅋㅋㅋ','오늘 점심 뭐 먹지','아무말 대잔치 시작!','@everyone 이거 보고 있는 사람?','나 지금 뭐하고 있게?','치킨 먹고싶다 🍗','ㅇㅈ?','내가 제일 잘나가','월요일 싫다…','이 봇 누가 만들었어?','메롱','할 말이 없네'];
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-$('#ti').onkeydown=e=>{if(e.key=='Enter')$('#bs').click()};
+$('#ti').onkeydown=e=>{if(e.key=='Enter'&&!e.isComposing&&e.keyCode!==229)$('#bs').click()};
 $('#bs').onclick=()=>{const ti=$('#ti'),tx=ti.value.trim()||W[Math.floor(Math.random()*W.length)];ti.value='';
 const m=lg('<b>대상유저</b> '+esc(tx).replace(/@everyone/g,'<span class="mt">@everyone</span>'));if(!$('#on').checked)return;
 setTimeout(()=>{m.className='m del';m.textContent='🗑️ 메시지가 자동 삭제되었습니다';setTimeout(()=>m.remove(),900);
