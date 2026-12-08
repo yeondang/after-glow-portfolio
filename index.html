@@ -146,7 +146,7 @@ const F=[
 ['투표','G','서버 내 투표 기능','🗳️ 투표가 시작되었습니다.'],
 ['DM 문의','G','슬래시 명령어 없이 봇에게 DM을 보내면 문의가 접수','DM: 문의드립니다.\n✅ 문의가 접수되었습니다.']];
 // 미리보기
-const P=[['📜 서버 로그\n서버 이벤트가 웹후크로 전송되어\n로그 채널에 기록됩니다.',''],['🚨 긴급 백업 알림\n10초 내 채널/역할 3개 이상 삭제 감지\n→ 백업 스냅샷 저장\n→ 서버 소유자 DM·채널로 즉시 알림','r'],['<span class=\"lk\">Afterglow Portfolio</span>\nAfterglow 포트폴리오입니다.\nCopyright © 연장. All rights reserved.<span class=\"bn\"></span>','l']];
+const P=[['📜 서버 로그\n서버 이벤트가 웹후크로 전송되어\n로그 채널에 기록됩니다.',''],['🚨 긴급 백업 알림\n10초 내 채널/역할 3개 이상 삭제 감지\n→ 백업 스냅샷 저장\n→ 서버 소유자 DM·채널로 즉시 알림','r'],['<span class=\"lk\">Afterglow • Discord App</span>\n디스코드 서버 관리봇입니다.\nCopyright © 연장. All rights reserved.<span class=\"bn\"></span>','l']];
 const pv=$('#pv');const sp=i=>{pv.innerHTML=P[i][0];pv.className='emb '+P[i][1];document.querySelectorAll('.hero .tab').forEach((b,j)=>b.classList.toggle('on',j==i))};
 document.querySelectorAll('.hero .tab').forEach(b=>b.onclick=()=>sp(+b.dataset.v));sp(0);
 // 쇼케이스
