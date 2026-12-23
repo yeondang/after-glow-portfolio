@@ -348,7 +348,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .sb:hover{border-color:var(--p)}.sb:active{transform:scale(.9)}
 .slides{display:grid;overflow:hidden;touch-action:pan-y}
 .slide{grid-area:1/1;min-width:0;opacity:0;visibility:hidden;transform:translateX(var(--sx,40px));transition:opacity .3s,transform .45s cubic-bezier(.2,.9,.2,1),visibility 0s .45s}
-.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.9,.2,1)}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.9,.2,1),padding: 2px;}
 /* 초대 링크 미리보기 카드 */
 .pr.top{align-items:start}.pr.top .plb{padding-top:8px}
 .pc{display:block;border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--c);color:var(--tx);text-decoration:none;transition:transform .35s cubic-bezier(.2,.9,.2,1),border-color .2s,box-shadow .3s}
